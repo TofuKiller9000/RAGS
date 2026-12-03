@@ -1,0 +1,9 @@
+{
+	"OutputFiles": [
+		"..\\..\\..\\x64\\UnrealGame\\Shipping\\RadioAG\\Module.RadioAG.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Shipping\\RadioAG\\FSong.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Shipping\\RadioAG\\FStation.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Shipping\\RadioAG\\RadioAG.cpp.obj",
+		"..\\..\\..\\x64\\UnrealGame\\Shipping\\RadioAG\\RadioEnums.cpp.obj"
+	]
+}
