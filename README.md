@@ -49,6 +49,23 @@ cd YourProject
 git clone YOUR_REPOSITORY_URL Plugins/RAGS
 ```
 
+### Using in C++
+
+Edit YourProjectBuild.cs to include the RAGS plugin path: 
+
+
+```bash
+using System.IO;
+using UnrealBuildTool;
+
+public class YourProject : ModuleRules
+{
+		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
+	
+		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "RadioAG", });
+}
+```
+
 ### How to use
 
 RAGS provides an editor-based interface that allows you to configure your radio stations and automatically generate the necessary DataTable and MetaSound configurations.
