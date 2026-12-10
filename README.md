@@ -66,7 +66,37 @@ public class YourProject : ModuleRules
 }
 ```
 
-### How to use
+## Initial Setup
+
+Before using RAGS, you must first create the required folder structure and DataTable within your Unreal Engine project's Content folder.
+
+### 1. Creating the Radio Folder
+
+Navigate to your project's **Content** folder and create a new folder named `Radio`.
+
+Inside the newly created `Radio` folder, create another folder named `MetasoundStations`.
+
+Your folder structure should look like this:
+
+```text
+Content/
+└── Radio/
+    └── MetasoundStations/
+```
+
+### 2. Creating the Station DataTable
+
+Next, create a DataTable that will store the information for your radio stations.
+
+1. Navigate to your newly created `Radio` folder.
+2. Right-click inside the Content Browser.
+3. Select **Miscellaneous → Data Table**.
+4. When prompted to select a Row Structure, choose the **Station** structure.
+5. Name the DataTable `DT_RadioStations`.
+
+**Note:** Make sure to follow this folder structure exactly, as RAGS uses these locations when generating and configuring your radio assets.
+
+## How to use
 
 RAGS provides an editor-based interface that allows you to configure your radio stations and automatically generate the necessary DataTable and MetaSound configurations.
 
@@ -172,6 +202,8 @@ You can navigate to the generated assets through the Content Browser and use the
 
 ---
 
+*Disclaimer* 
+All sound assets utilized for this plugin-in are in the public domain, and are free to be utilized for Creative and Commercial use. 
 
 **RAGS – Radio Auto-Generated System**
 
