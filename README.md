@@ -63,7 +63,7 @@ Clicking the RAGS icon will open the RAGS configuration menu, where you can crea
 
 ### 2. Default Configuration
 
-![RAGS Default Menu](Images/RAGS_DefaultMenu.png)
+![RAGS Default Menu](Images/RAGS_DefaultMenu.PNG)
 
 When first opened, RAGS automatically populates the configuration menu with a set of default stations.
 
@@ -75,7 +75,7 @@ You can then begin creating your own station configurations.
 
 ### 3. Creating Radio Stations
 
-![RAGS Add Station](Images/RAGS_AddStation.png)
+![RAGS Add Station](Images/RAGS_AddStation.PNG)
 
 To create a new station, click the **Add Station** button located at the top of the RAGS menu.
 
@@ -93,7 +93,7 @@ Each station is configured independently, allowing you to create multiple statio
 
 ### 4. Adding Songs
 
-![RAGS Add Song](Images/RAGS_AddSong.png)
+![RAGS Add Song](Images/RAGS_AddSong.PNG)
 
 Each station has its own collection of audio content.
 
@@ -105,7 +105,7 @@ Repeat this process for each station until you have created all the radio statio
 
 ### 5. Generating the Radio
 
-![RAGS Generate Radio](Images/RAGS_GenerateRadio.png)
+![RAGS Generate Radio](Images/RAGS_GenerateRadio.PNG)
 
 Once all your stations have been configured, you can generate the radio system.
 
