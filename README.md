@@ -119,7 +119,7 @@ RAGS will then begin generating the necessary data and configuring the correspon
 
 ### 6. Automatic DataTable Generation
 
-After clicking **Generate Radio**, RAGS automatically populates a DataTable using the stations configured in the RAGS menu.
+After clicking **Generate Radio**, RAGS automatically populates the previously made DataTable using the stations configured in the RAGS menu.
 
 This DataTable serves as the central collection of station information, containing the values assigned to each generated station.
 
