@@ -31,6 +31,10 @@ removed, and edited while in the Editor without making new files.
 - **Automatic MetaSound Configuration** - Automatically populate generated FM and AM MetaSounds with station data
 - **Editor-Based Workflow** - Manage radio stations directly through the Unreal Editor without manually editing DataTables or MetaSound Parameters
 
+### Example Project
+
+Check out the available [example project](https://github.com/TofuKiller9000/RAGS-Example-Project) to try it yourself along with a free integrated UI.
+
 ![RAGS Generate Radio Example](Images/GenerateRadioExample.gif)
 ---
 
