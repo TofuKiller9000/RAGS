@@ -26,7 +26,8 @@ removed, and edited while in the Editor without making new files.
 
 - **Radio Tuning** – Switch between stations with audio
   behaviour designed to simulate real radio tuning.
-
+- **Automatic MetaSound Configuration** - Automatically populate generated FM and AM MetaSounds with station data
+- **Editor-Based Workflow** - Manage radio stations directly through the Unreal Editor without manually editing DataTables or MetaSound Parameters
 ---
 
 ## Installation
@@ -47,6 +48,105 @@ project's Plugins directory:
 cd YourProject
 git clone YOUR_REPOSITORY_URL Plugins/RAGS
 ```
+
+### How to use
+
+RAGS provides an editor-based interface that allows you to configure your radio stations and automatically generate the necessary DataTable and MetaSound configurations.
+
+### 1. Opening RAGS
+
+Click the **RAGS symbol** located at the top of the Unreal Engine editor toolbar.
+
+![RAGS Toolbar Icon](Images/RAGS_Toolbar.png)
+
+Clicking the RAGS icon will open the RAGS configuration menu, where you can create, manage, and configure your radio stations.
+
+### 2. Default Configuration
+
+![RAGS Default Menu](Images/RAGS_DefaultMenu.png)
+
+When first opened, RAGS automatically populates the configuration menu with a set of default stations.
+
+These default values are provided for testing purposes, allowing you to explore the plugin's functionality without having to configure everything from scratch.
+
+If you would prefer to create your own radio stations, click the **checkmark** to disable the default stations and remove the pre-populated entries.
+
+You can then begin creating your own station configurations.
+
+### 3. Creating Radio Stations
+
+![RAGS Add Station](Images/RAGS_AddStation.png)
+
+To create a new station, click the **Add Station** button located at the top of the RAGS menu.
+
+Each station contains several configurable properties:
+
+| Property | Description |
+|---|---|
+| **Frequency** | The broadcast frequency assigned to the station. |
+| **Range** | Defines the flexible frequency range over which the station can be received. |
+| **AM / FM** | Determines whether the station broadcasts on the AM or FM band. |
+| **Station Name** | The name assigned to the radio station. |
+| **Songs** | A collection of audio files that can be played by the station. |
+
+Each station is configured independently, allowing you to create multiple stations with different frequencies, ranges, broadcast types, and playlists.
+
+### 4. Adding Songs
+
+![RAGS Add Song](Images/RAGS_AddSong.png)
+
+Each station has its own collection of audio content.
+
+To add a song to a station, click the **Add Song** button within that station's configuration.
+
+This allows you to build individual playlists for each station. When generated, the station's songs are included in its configuration and are randomly selected for playback.
+
+Repeat this process for each station until you have created all the radio stations you want to include in your project.
+
+### 5. Generating the Radio
+
+![RAGS Generate Radio](Images/RAGS_GenerateRadio.png)
+
+Once all your stations have been configured, you can generate the radio system.
+
+Before generating, make sure to provide the **file names for both the FM and AM MetaSound files**.
+
+These names determine the MetaSound assets that RAGS will generate for the respective broadcast types.
+
+Once everything is configured, click the **Generate Radio** button at the top of the RAGS menu.
+
+RAGS will then begin generating the necessary data and configuring the corresponding MetaSound assets.
+
+### 6. Automatic DataTable Generation
+
+After clicking **Generate Radio**, RAGS automatically populates a DataTable using the stations configured in the RAGS menu.
+
+This DataTable serves as the central collection of station information, containing the values assigned to each generated station.
+
+Rather than requiring you to manually enter station information into a DataTable, RAGS handles this process automatically.
+
+### 7. MetaSound Configuration
+
+Once the DataTable has been generated, RAGS processes the station information and automatically adds **all the values contained within the DataTable** to the corresponding FM and AM MetaSound files.
+
+This allows the generated MetaSounds to access the station configurations without requiring manual parameter setup.
+
+The generated MetaSounds are configured using the station information supplied through the DataTable, connecting your editor-based configurations to the procedural audio system.
+
+### 8. Generated File Location
+
+By default, RAGS places both generated MetaSound files inside the following directory:
+
+```text
+Radio/
+└── Metasound/
+    ├── FM MetaSound
+    └── AM MetaSound
+```
+
+The generated DataTable and MetaSound assets are created as part of the radio generation workflow.
+
+You can navigate to the generated assets through the Content Browser and use them within your project.
 
 ### Requirements
 
