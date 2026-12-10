@@ -57,7 +57,7 @@ RAGS provides an editor-based interface that allows you to configure your radio 
 
 Click the **RAGS symbol** located at the top of the Unreal Engine editor toolbar.
 
-![RAGS Toolbar Icon](Images/RAGS_Toolbar.png)
+![RAGS Toolbar Icon](Images/RAGS_Toolbar.PNG)
 
 Clicking the RAGS icon will open the RAGS configuration menu, where you can create, manage, and configure your radio stations.
 
